@@ -1,4 +1,4 @@
-const { app, BrowserWindow, ipcMain } = require('electron')
+const { app, BrowserWindow, ipcMain,Menu } = require('electron')
 const path = require('path')
 const fs = require('fs')
 
@@ -19,7 +19,7 @@ function createWindow() {
     show: false,
     backgroundColor: '#fafafa',
   })
-
+  Menu.setApplicationMenu(null)
   if (isDev) {
     mainWindow.loadURL('http://localhost:5173')
     mainWindow.webContents.openDevTools()

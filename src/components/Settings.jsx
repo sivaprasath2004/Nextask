@@ -28,9 +28,9 @@ const sections = [
   { id: 'quickadd', label: 'Quick Add', icon: Zap },
   { id: 'productivity', label: 'Productivity', icon: BarChart3 },
   { id: 'reminders', label: 'Reminders', icon: Bell },
-  { id: 'notifications', label: 'Notifications', icon: Bell },
+  // { id: 'notifications', label: 'Notifications', icon: Bell },
   { id: 'backups', label: 'Backups', icon: Cloud },
-  { id: 'integrations', label: 'Integrations', icon: Link2 },
+  // { id: 'integrations', label: 'Integrations', icon: Link2 },
   { id: 'calendars', label: 'Calendars', icon: Calendar },
 ]
 
